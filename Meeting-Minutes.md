@@ -90,7 +90,7 @@
 * separated the team successfully 
 * forked the repository of the project
 
-## **Meeting 9 - February 25th, 2022 @ 10:30pm 30 minutes - Sprint 2**
+## **Meeting 9 - February 25th, 2022 @ 10:30pm 30 minutes - Sprint 3**
 
 **Attendees:** Aminata LO, Pavithra Sivagnanasuntharam, Asha Islam.
 
