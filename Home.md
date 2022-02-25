@@ -30,6 +30,3 @@ Stay tuned!
   </tr>
 </table>
 
-## Meeting Minutes
-
-1. Thursday, February 24th, 2021
