@@ -99,3 +99,15 @@
 **Meeting Notes:** 
 * discussed on the framework that will be used for the project
 * updated the repository (README.md file, issues, wiki page,...)
+
+## **Meeting 10 - February 27th, 2022 @ 6:00pm 120 minutes - Sprint 3**
+
+**Attendees:** Aminata LO, Pavithra Sivagnanasuntharam, Asha Islam.
+
+**Main Purpose:** Pair Programming on the front-end.
+
+**Meeting Notes:** 
+* Introduction of React Framework
+* Working on the front-end of the website
+* separation of tasks
+* Creation of database 
