@@ -111,3 +111,16 @@
 * Working on the front-end of the website
 * separation of tasks
 * Creation of database 
+
+## **Meeting 11 - March 1st, 2022 @ 7:00pm 60 minutes - Sprint 3**
+
+**Attendees:** Aminata LO, Pavithra Sivagnanasuntharam, Asha Islam.
+
+**Main Purpose:** Working on the checkout page and continuous work on front-end of Home Page
+
+**Meeting Notes:** 
+* Creation of the checkout page
+* Working on the front-end of the website
+
+
+
