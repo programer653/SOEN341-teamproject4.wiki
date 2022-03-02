@@ -123,4 +123,13 @@
 * Working on the front-end of the website
 
 
+## **Meeting 12 - March 2nd, 2022 @ 4:00pm 60 minutes - Sprint 3**
+
+**Attendees:** Pavithra Sivagnanasuntharam, Asha Islam.
+
+**Main Purpose:** (Pair Programming) Working on checkout page and removing items from basket
+
+**Meeting Notes:** 
+* Add a remove button in the checkout page
+* Look at the bugs and fix the issues
 
