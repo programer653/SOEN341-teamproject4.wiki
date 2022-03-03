@@ -133,3 +133,16 @@
 * Add a remove button in the checkout page
 * Look at the bugs and fix the issues
 
+
+## **Meeting 13 - March 2nd, 2022 @ 9:00pm 180 minutes - Sprint 3**
+
+**Attendees:** Pavithra Sivagnanasuntharam, Asha Islam, Aminata LO.
+
+**Main Purpose:** (Pair Programming) Debugging the login page
+
+**Meeting Notes:** 
+* Solving the issues on the login page
+* Adding the navigation bar banner on the home page
+* Working on CSS portion of the code
+* Creation of a logo for our website
+
