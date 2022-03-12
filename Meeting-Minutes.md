@@ -146,3 +146,26 @@
 * Working on CSS portion of the code
 * Creation of a logo for our website
 
+
+## **Meeting 14 - March 4th, 2022 @ 7:00pm 30 minutes - Sprint 3**
+
+**Attendees:** Pavithra Sivagnanasuntharam, Asha Islam, Aminata LO.
+
+**Main Purpose:** Next Steps for Project
+
+**Meeting Notes:** 
+* Creating the filter page
+* Make sure everyone is implemented the database in their branch 
+* Type of products that we want on our website 
+* Additional features we want to implement 
+
+
+## **Meeting 15 - March 12, 2022 @ 10:00pm 120 minutes - Sprint 3**
+
+**Attendees:** Pavithra Sivagnanasuntharam, Asha Islam, Aminata LO.
+
+**Main Purpose:** (Pair Programming) Troubleshooting Firebase
+
+**Meeting Notes:** 
+* Solving issues on Firebase implementation into the project 
+* Organizing the admin view page 
