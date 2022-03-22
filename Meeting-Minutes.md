@@ -169,3 +169,15 @@
 **Meeting Notes:** 
 * Solving issues on Firebase implementation into the project 
 * Organizing the admin view page 
+
+
+## **Meeting 16 - March 20, 2022 @ 10:00pm 100 minutes - Sprint 3**
+
+**Attendees:** Pavithra Sivagnanasuntharam, Asha Islam, Aminata LO.
+
+**Main Purpose:** (Pair Programming) Implementation of administration page into main trouble shooting.
+
+**Meeting Notes:** 
+* Solving issues on admin login page 
+* Organizing the admin view page 
+* Implementation of the admin login page into the project 
