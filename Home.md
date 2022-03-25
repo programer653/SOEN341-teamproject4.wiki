@@ -30,3 +30,6 @@ Stay tuned!
   </tr>
 </table>
 
+# Block Diagram 
+
+![](https://scontent.fymy1-1.fna.fbcdn.net/v/t1.15752-9/275367382_3092416981015051_7186295889320951816_n.png?_nc_cat=100&ccb=1-5&_nc_sid=ae9488&_nc_ohc=iaUxLjRlG6kAX_Be6aB&_nc_ht=scontent.fymy1-1.fna&oh=03_AVKSdRehq8wihCz93AY3x50HvuxE1PPu4NXey02B5QI_aQ&oe=62643CD1)
