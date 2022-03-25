@@ -181,3 +181,13 @@
 * Solving issues on admin login page 
 * Organizing the admin view page 
 * Implementation of the admin login page into the project 
+
+## **Meeting 17 - March 24, 2022 @ 8:00pm 90 minutes - Sprint 3**
+
+**Attendees:** Pavithra Sivagnanasuntharam, Asha Islam, Aminata LO.
+
+**Main Purpose:** Working on Block Diagram + Final touches of Sprint 3
+
+**Meeting Notes:** 
+* Solving bugs
+* Organizing the block diagram 
