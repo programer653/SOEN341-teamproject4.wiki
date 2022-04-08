@@ -30,6 +30,10 @@ Stay tuned!
   </tr>
 </table>
 
-# Block Diagram 
+# UML Diagram 
 
 ![](https://scontent.fymy1-1.fna.fbcdn.net/v/t1.15752-9/275367382_3092416981015051_7186295889320951816_n.png?_nc_cat=100&ccb=1-5&_nc_sid=ae9488&_nc_ohc=iaUxLjRlG6kAX_Be6aB&_nc_ht=scontent.fymy1-1.fna&oh=03_AVKSdRehq8wihCz93AY3x50HvuxE1PPu4NXey02B5QI_aQ&oe=62643CD1)
+
+# Block Diagram
+
+![](https://scontent.fyhu1-1.fna.fbcdn.net/v/t1.15752-9/277610983_3219817164901430_8562878203681000272_n.png?_nc_cat=106&ccb=1-5&_nc_sid=ae9488&_nc_ohc=r53_11TGCIoAX9Lyps1&_nc_ht=scontent.fyhu1-1.fna&oh=03_AVL4jHV2_6nH-vUXTV8CjUXD7QydtxzkHRoW2iy2mAybpQ&oe=62751F36)
