@@ -191,3 +191,14 @@
 **Meeting Notes:** 
 * Solving bugs
 * Organizing the block diagram 
+
+
+## **Meeting 18 - March 28, 2022 @ 7:00pm 60 minutes - Sprint 3**
+
+**Attendees:** Pavithra Sivagnanasuntharam, Asha Islam, Aminata LO.
+
+**Main Purpose:** Pair Programming for Sprint 4
+
+**Meeting Notes:** 
+* Working on the filtering page
+* Fixing issue of displaying content on the database
